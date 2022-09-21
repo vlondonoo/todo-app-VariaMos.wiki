@@ -34,7 +34,7 @@ The backendUrl should match the URL where the VariaMosComponentManagement projec
 
 # To-do project models set-up
 
-1. Download the _Project-to-do-list.json_ file which can be found in [here].(https://drive.google.com/file/d/1038xJDOFC0bvo7R8VcQ9l48LwvEb6Iw1/view?usp=sharing). It can also be found [here].(https://github.com/vlondonoo/todo-app/blob/main/Project-to-do-list.json).
+1. Download the _Project-to-do-list.json_ file which can be found in [here].(https://drive.google.com/file/d/1038xJDOFC0bvo7R8VcQ9l48LwvEb6Iw1/view?usp=sharing). It can also be found [here].(https://github.com/vlondonoo/todo-app-VariaMos/blob/master/Project-todoapp.json).
 2. Open the VariaMos application over the browser.
 3. Select _Projects_ menu option.
 4. Over the _Import a Project_ section, click the _Choose File_ button.
