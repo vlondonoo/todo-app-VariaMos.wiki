@@ -8,7 +8,7 @@ The to-do applications can have the following features:
   * Create tasks with images.
   * Check and uncheck completed tasks.
 
-Here there are two different tools to derivate the todo-app product.
+Here the two different tools used to derivate the todo-app products.
 
 ## VariaMos and FragOp
 
