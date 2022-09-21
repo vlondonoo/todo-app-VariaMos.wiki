@@ -14,6 +14,5 @@ After the installation, navigate to localhost:80 in the browser and it should lo
 ![image](https://user-images.githubusercontent.com/31322102/125554159-08ffa12f-bd86-4ceb-8217-7437fa4164b8.png)
 
 ### 2. VariaMosComponentManagement plugin
-Install the external plugin of VariaMos called **VariaMosComponentManagement**, This is a tool, which will allow to assemble the to-do project components, and also to derivate applications (SPL products). more info[here](https://github.com/VariaMosORG/VariaMosComponentManagement).
- 
-In the terminal run the command `sudo docker run -d -p 8081:8081 --name variamos-cm danielgara/variamoscomponentdeployment`.
+Install the external plugin of VariaMos called **VariaMosComponentManagement**, running in the terminal the command `sudo docker run -d -p 8081:8081 --name variamos-cm danielgara/variamoscomponentdeployment`.
+This is a tool, which will allow to assemble the to-do project components, and also to derivate applications (SPL products). more info[here](https://github.com/VariaMosORG/VariaMosComponentManagement).
