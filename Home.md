@@ -20,7 +20,8 @@ FragOp framework together with the VariaMos tool help to generate or derivate a 
 
 In order to derivate this TO-Do project with variaMos tool and FragOp framework, we suggest you read the following pages in order:
 
-1. **[FragOp - Requirements](https://github.com/vlondonoo/todo-app/wiki/FragOP-%E2%80%90-Requirements)**
-2.  **[FragOp - To‐do project set‐up](https://github.com/vlondonoo/todo-app/wiki/FragOp-%E2%80%90-To%E2%80%90do-project-set%E2%80%90up)**
-3. **[FragOp - Derive a to‐do application](https://github.com/vlondonoo/todo-app/wiki/FragOp-%E2%80%90-Derive-a-to%E2%80%90do-application)**
-4. **[FragOp - Run the derived project](https://github.com/vlondonoo/todo-app/wiki/FragOp-%E2%80%90-Run-the-derived-project)**
+1. **[Requirements](https://github.com/vlondonoo/todo-app/wiki/FragOP-%E2%80%90-Requirements)**
+2.  **[To‐do project set‐up](https://github.com/vlondonoo/todo-app/wiki/FragOp-%E2%80%90-To%E2%80%90do-project-set%E2%80%90up)**
+3. **[Derive a to‐do application](https://github.com/vlondonoo/todo-app/wiki/FragOp-%E2%80%90-Derive-a-to%E2%80%90do-application)**
+4. **[Derive a to‐do application](https://github.com/vlondonoo/todo-app/wiki/FragOp-%E2%80%90-Derive-a-to%E2%80%90do-application)**
+5. **[Run the derived project](https://github.com/vlondonoo/todo-app/wiki/FragOp-%E2%80%90-Run-the-derived-project)**
