@@ -23,6 +23,13 @@ The backendUrl should match the URL where the VariaMosComponentManagement projec
 
 ![recorded2](https://user-images.githubusercontent.com/31322102/124213946-102a2580-dab7-11eb-8d1d-721321808cfb.gif)
 
+# Check installed models.
+As a new deployment model was added is important to check the models available installed
+1.  In variamos webpage go to VariaMos _config_ menu option.
+2.  Look for the _Available Installed Models_ section, and click on discover installed models button.
+
+![image](https://user-images.githubusercontent.com/31322102/191622199-7799dd60-cdc3-4129-a24e-e1ea7fd47958.png)
+
 # Check backend connection.
 
 1. Go to _ComponentModel_ left side option.
