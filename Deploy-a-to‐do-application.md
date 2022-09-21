@@ -1,1 +1,61 @@
-Create a github repository
+## Create a new GitHub repository
+
+Based on the github documentation (https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository), they have created two repository called todoapp-backend and todoapp-frontend.
+
+![image](https://user-images.githubusercontent.com/31322102/191613599-495ce2f6-66d8-4d1f-ae44-910a833b7037.png)
+
+<br />
+
+![Todo Architecture-Página-12 drawio](https://user-images.githubusercontent.com/31322102/191613748-58e99bde-1da6-4b15-86fd-1ea7d3b4cf25.png)
+
+<br />
+
+![Todo Architecture-Página-12 drawio (1)](https://user-images.githubusercontent.com/31322102/191613838-d4d737b7-aa21-43ba-8dbf-1cbd77aa14b2.png)
+
+<br /> 
+## Creating a personal access token
+Based on the GitHub documentation (https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)  was created a personal token from the personal account
+
+Create a GCP project (https://developers.google.com/workspace/guides/create-project)
+
+
+
+![Todo Architecture-Página-12 drawio (2)](https://user-images.githubusercontent.com/31322102/191613982-8d9466f0-a973-42e2-95ec-562e24ac0970.png)
+<br />
+![Todo Architecture-Página-12 drawio (3)](https://user-images.githubusercontent.com/31322102/191614038-3c71e2d6-8c2b-457e-a492-c5e805f2626f.png)
+
+<br />
+
+Create triggers in cloud build https://cloud.google.com/build/docs/automating-builds/create-manage-triggers#console
+
+![Todo Architecture-Página-12 drawio (4)](https://user-images.githubusercontent.com/31322102/191614150-79f0dd96-f8cc-4a72-83f5-1f95b6505ca7.png)
+
+<br />
+![Todo Architecture-Página-12 drawio (5)](https://user-images.githubusercontent.com/31322102/191614224-2e39e006-143b-4a8f-adf8-b5b024087767.png)
+
+
+go to connect to repository and follow the steps
+
+
+
+![Todo Architecture-Página-12 drawio (6)](https://user-images.githubusercontent.com/31322102/191614309-1ee09138-5dc1-40f9-920b-f34c4101ccc0.png)
+<br />
+
+![Todo Architecture-Página-12 drawio (7)](https://user-images.githubusercontent.com/31322102/191614390-b8b28454-d7dd-4c0a-b1f9-1c6228b36069.png)
+
+
+Select the repository and the branch then create the tirgger
+
+
+Create Services in cloud run
+
+https://cloud.google.com/run/docs/developing 
+
+
+Create and configure cloudbuild.yaml https://cloud.google.com/build/docs/configuring-builds/create-basic-configuration
+here it will be created the service which is going to create the separete intance
+
+![Todo Architecture-process drawio (2)](https://user-images.githubusercontent.com/31322102/191614485-154962c6-ba8e-4bec-8973-98ceaab55e6d.png)
+<br />
+Configure github personal acces token in variaMos
+
