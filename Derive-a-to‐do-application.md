@@ -1,0 +1,52 @@
+In this section, we will learn how to derive a specific to-do application, by using the to-do project.
+
+The next items are available in the _derivation_ menu, some of them will allow us to derive specific spl applications (products). We will explain the use of these elements in this section.
+
+![image](https://user-images.githubusercontent.com/31322102/126471635-5f0e58d8-989e-46e5-b32f-d5532a351abb.png)
+
+# Product configuration
+1. Open the VariaMos application over the browser.
+2. Select _Projects_ menu option.
+3. Select the _to-do_ project.
+4. Go to the _FeatureModel_ section.
+5. Select or unselect the features that are needed for the new product, there are some components that are mandatory because represent the base for the products which are BasicStruture and To-do. In this example, we will select all the features without including the OrderByTitle feature, which means, we will derive a to-do application that includes everything, but none the OrderByTitle functionality (which allows to order the tasks by title).
+6. Click the _save all models_ button (the first one in the buttons area) to save the selected features.
+
+![save-model](https://user-images.githubusercontent.com/31322102/128612233-d57b43b2-e98d-4420-863e-11b300b35efe.gif)
+
+# Execute derivation
+1. Go to the _ComponentModel_ tab.
+2. Go to _Derivation_ grey menu.
+3. Select the _Execute Derivation_ option.
+4. Confirm the execution by clicking on the _Confirm_ button.
+
+# Clean derivation
+1. Go to the _ComponentModel_ tab.
+2. Go to _Derivation_ grey menu.
+3. Select the _Clean comments_ option.
+4. In the empty field, you should write the name of a file that is needed be cleaned (to delete some comments that VariaMos and FragOP include in the product derivation process). In this case, you should type _package.json_ because this type of file doesn't allow comments. And if you keep those comments, the application won't execute and run.
+5. Confirm the action.
+
+![product2](https://user-images.githubusercontent.com/31322102/124483053-8a84cf00-dd6f-11eb-8ed4-5cf40832e48d.gif)
+
+# Customize derivation 
+1. Go to the _ComponentModel_ tab.
+2. Go to _Derivation_ grey menu.
+3. Select the _Customize Derivation_ option.
+5. Select _next_ button.
+6. Customize the constants file, depending on the local MySQL credentials. Here you should place an user and password of your mysql database, which will be required to run the derived application. This is explained in the this page.
+7. Confirm the action
+
+![custom](https://user-images.githubusercontent.com/31322102/126466543-1d7cd8a8-1aab-4f61-a3d9-1e1745fbb383.gif)
+
+# Obtain the derived product
+This item is going to download the executed product to work on.
+
+1. Go to the _ComponentModel_ tab.
+2. Go to _Derivation_ grey menu.
+3. Select the _Obtain Product (.zip)_ option.
+4. Confirm the action.
+
+Here you will get the derived application code. This is an assembled code which includes the functionalities related with the selected features for this specific product.
+
+![image](https://user-images.githubusercontent.com/31322102/124483426-f109ed00-dd6f-11eb-9298-96ff97787e7c.png)
