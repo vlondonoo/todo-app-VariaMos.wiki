@@ -1,6 +1,10 @@
-## Create a new GitHub repository
+In this section, we will learn how to deploy a specific derivated to-do application, by using the to-do project with variaMos and FragOP, GitHub, and Google cloud platform([GCP](https://cloud.google.com)).
 
-Based on the github documentation (https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository), they have created two repository called todoapp-backend and todoapp-frontend.
+For this thwy will be needed some extra configurations and set up
+
+ ### 1.  **Create two new GitHub repositories**
+
+Based on the GitHub documentation [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository), it will be needed to create two new repositories one for the backend app called todoapp-backend and another one for the frontend called todoapp-frontend.
 
 ![image](https://user-images.githubusercontent.com/31322102/191613599-495ce2f6-66d8-4d1f-ae44-910a833b7037.png)
 
@@ -13,10 +17,13 @@ Based on the github documentation (https://docs.github.com/en/repositories/creat
 ![Todo Architecture-Página-12 drawio (1)](https://user-images.githubusercontent.com/31322102/191613838-d4d737b7-aa21-43ba-8dbf-1cbd77aa14b2.png)
 
 <br /> 
-## Creating a personal access token
-Based on the GitHub documentation (https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)  was created a personal token from the personal account
 
-Create a GCP project (https://developers.google.com/workspace/guides/create-project)
+### 2. **Creating a personal access token**
+
+Based on the GitHub documentation [here](https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)  was created a personal token from the personal account that allow us access to the repositories from other tools as variaMos
+
+### 3. **Create a GCP project**
+(https://developers.google.com/workspace/guides/create-project)
 
 
 
