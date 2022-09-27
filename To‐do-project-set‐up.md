@@ -57,7 +57,7 @@ As a new deployment model was added is important to check the models available i
 3. Select the option _Test Component Management Backend_.
 4. It should appear a pop up saying _backend connection is ok_ that means that backendURL is pointing to the VariaMosComponentManagement application.
 
-![checkBackend](https://user-images.githubusercontent.com/31322102/124389711-fdc60c80-dcad-11eb-997d-f6eb9c07b375.gif)
+![testbackend](https://user-images.githubusercontent.com/31322102/192547898-51f08f76-9709-4d6b-91f1-8adbfe5a58bd.gif)
 
 # F. To-do project components set-up
 
