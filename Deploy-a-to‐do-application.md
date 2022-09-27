@@ -2,7 +2,7 @@ In this section, we will learn how to deploy a specific derivated to-do applicat
 
 For this thwy will be needed some extra configurations and set up
 
- ### 1.  **Create two new GitHub repositories**
+ ## 1.  **Create two new GitHub repositories**
 
 Based on the GitHub documentation [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository), it will be needed to create two new repositories one for the backend app called todoapp-backend and another one for the frontend called todoapp-frontend.
 
@@ -18,11 +18,11 @@ Based on the GitHub documentation [here](https://docs.github.com/en/repositories
 
 <br /> 
 
-### 2. **Creating a personal access token**
+## 2. **Creating a personal access token**
 
 Based on the GitHub documentation [here](https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)  was created a personal token from the personal account that allow us access to the repositories from other tools as variaMos
 
-### 3. **Create a GCP project**
+## 3. **Create a GCP project**
 (https://developers.google.com/workspace/guides/create-project)
 
 
@@ -33,7 +33,8 @@ Based on the GitHub documentation [here](https://docs.github.com/en/enterprise-s
 
 <br />
 
-Create triggers in cloud build https://cloud.google.com/build/docs/automating-builds/create-manage-triggers#console
+## 4. **Create triggers in cloud build**
+https://cloud.google.com/build/docs/automating-builds/create-manage-triggers#console
 
 ![Todo Architecture-Página-12 drawio (4)](https://user-images.githubusercontent.com/31322102/191614150-79f0dd96-f8cc-4a72-83f5-1f95b6505ca7.png)
 
@@ -53,7 +54,7 @@ go to connect to repository and follow the steps
 
 Select the repository and the branch then create the tirgger
 
-
+## 5. **Create Services in cloud run**
 Create Services in cloud run
 
 https://cloud.google.com/run/docs/developing 
@@ -64,5 +65,7 @@ here it will be created the service which is going to create the separete intanc
 
 ![Todo Architecture-process drawio (2)](https://user-images.githubusercontent.com/31322102/191614485-154962c6-ba8e-4bec-8973-98ceaab55e6d.png)
 <br />
-Configure github personal acces token in variaMos
+
+## 5. **Configure github personal acces token in variaMos**
+
 
