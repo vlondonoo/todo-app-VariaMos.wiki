@@ -46,11 +46,20 @@ As a new deployment model was added is important to check the models available i
 2. Open the VariaMos application over the browser.
 3. Select _Projects_ menu option.
 4. Over the _Import a Project_ section, click the _Choose File_ button.
-3. Import the _Project-to-do-list.json_ file from the unziped project which was already downloaded.
+3. Import the _Project-todoapp.json_ file from the unziped project which was already downloaded.
 
-![recordedupload](https://user-images.githubusercontent.com/31322102/124216156-289c3f00-dabb-11eb-96c1-1a6f5f7a9d79.gif)
+![todoapp](https://user-images.githubusercontent.com/31322102/192543182-32d99023-8787-498a-ab8f-052cdbf53f20.gif)
 
-# E. To-do project components set-up
+# E. Check backend connection.
+
+1. Go to _ComponentModel_ left side option.
+2. Go to **Derivation** menu option.
+3. Select the option _Test Component Management Backend_.
+4. It should appear a pop up saying _backend connection is ok_ that means that backendURL is pointing to the VariaMosComponentManagement application.
+
+![checkBackend](https://user-images.githubusercontent.com/31322102/124389711-fdc60c80-dcad-11eb-997d-f6eb9c07b375.gif)
+
+# F. To-do project components set-up
 
 1. Open the VariaMos application over the browser.
 2. Select _Projects_ menu option.
@@ -61,14 +70,4 @@ As a new deployment model was added is important to check the models available i
 
 You can check if the components were properly uploaded, by reviewing the next gif (which uses _show file code_ option from the _Derivation_ menu).
 
-![uploadComponents](https://user-images.githubusercontent.com/31322102/124391150-d0c92800-dcb4-11eb-8cd8-379beb3ffba4.gif)
-
-
-# F. Check backend connection.
-
-1. Go to _ComponentModel_ left side option.
-2. Go to **Derivation** menu option.
-3. Select the option _Test Component Management Backend_.
-4. It should appear a pop up saying _backend connection is ok_ that means that backendURL is pointing to the VariaMosComponentManagement application.
-
-![checkBackend](https://user-images.githubusercontent.com/31322102/124389711-fdc60c80-dcad-11eb-997d-f6eb9c07b375.gif)
+![loadcomponetszip](https://user-images.githubusercontent.com/31322102/192546480-38267565-92a3-4792-849c-70a244977e8c.gif)
