@@ -1,5 +1,7 @@
 In this section, we will configure a set of elements needed to upload and run the final product code over the cloud.
-For this it will be mandatory have a github account and a google cloud account.
+For this it will be mandatory have a github account and a google cloud account for cloud build and cloud run services.
+
+![Todo Architecture-Página-12 drawio](https://user-images.githubusercontent.com/31322102/191613748-58e99bde-1da6-4b15-86fd-1ea7d3b4cf25.png)
 
 # Requirements
 1. Github account
