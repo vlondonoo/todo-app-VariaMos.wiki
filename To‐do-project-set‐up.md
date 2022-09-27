@@ -1,6 +1,6 @@
 In this section, we will learn how to set-up the to-do project, with the use of (i) VariaMos, (ii) the VariaMosComponentManagement plugin, and (iii) some to-do project files.
 
-# Establishing a connection between VariaMos and the VariaMosComponentManagement plugin
+## A. Establishing a connection between VariaMos and the VariaMosComponentManagement plugin
 
 1. Open and run the VariaMos application over the browser.
 2. Open and run the VariaMosComponentManagement project.
@@ -19,18 +19,20 @@ The backendUrl should match the URL where the VariaMosComponentManagement projec
 }
 </pre>
 
-5. _Save_ the configuration then a pop-up will appear with a message which displays _Config set successfully_.
+5. _Save_ the configuration then a pop-up will appear with a message which displays _List of installed models updated_.
 
 ![recorded2](https://user-images.githubusercontent.com/31322102/124213946-102a2580-dab7-11eb-8d1d-721321808cfb.gif)
 
-# Check installed models.
+## B. Check installed models.
 As a new deployment model was added is important to check the models available installed
-1.  In variamos webpage go to VariaMos _config_ menu option.
-2.  Look for the _Available Installed Models_ section, and click on discover installed models button.
+1. In variamos webpage go to VariaMos _config_ menu option.
+2. In the left side go to VariaMos _config_ menu option.
+3. Look for the _Available Installed Models_ section at the right side, and click on discover installed models button.
+4. _Save_ the configuration then a pop-up will appear with a message which displays _Config set successfully_.
 
-![image](https://user-images.githubusercontent.com/31322102/191622199-7799dd60-cdc3-4129-a24e-e1ea7fd47958.png)
+![available](https://user-images.githubusercontent.com/31322102/192505646-e377ce50-238a-4134-96fb-d4ed7d481503.gif)
 
-# Download the project
+## C. Download the project
 1. Go to [todo-app-VariaMos](https://github.com/vlondonoo/todo-app-VariaMos) repository to the master branch 
 2. Go to the _Code_ green button and click it.
 3. Select the _Download ZIP_ option, then, all the repository will be downloaded.
@@ -38,7 +40,7 @@ As a new deployment model was added is important to check the models available i
 ![image](https://user-images.githubusercontent.com/31322102/192498027-ee4c77a5-4ad0-4091-8fe4-96863a941c39.png)
 
  
-# To-do project models set-up
+## D. To-do project models set-up
 
 1. Unzip the dowloaded project **todo-app-VariaMos**
 2. Open the VariaMos application over the browser.
@@ -48,7 +50,7 @@ As a new deployment model was added is important to check the models available i
 
 ![recordedupload](https://user-images.githubusercontent.com/31322102/124216156-289c3f00-dabb-11eb-96c1-1a6f5f7a9d79.gif)
 
-# To-do project components set-up
+## E. To-do project components set-up
 
 1. Open the VariaMos application over the browser.
 2. Select _Projects_ menu option.
@@ -62,7 +64,7 @@ You can check if the components were properly uploaded, by reviewing the next gi
 ![uploadComponents](https://user-images.githubusercontent.com/31322102/124391150-d0c92800-dcb4-11eb-8cd8-379beb3ffba4.gif)
 
 
-# Check backend connection.
+## F. Check backend connection.
 
 1. Go to _ComponentModel_ left side option.
 2. Go to **Derivation** menu option.
