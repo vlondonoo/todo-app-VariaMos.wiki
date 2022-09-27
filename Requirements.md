@@ -1,10 +1,10 @@
-# Requirements
+## Requirements
 To execute and use the to-do project, you need to install the next tools:
 * Docker
 * Variamos 
 * VariaMosComponentManagement
 
-# Installation
+## Installation
 ### 1. Docker
 Download and install Docker following the instructions from the official website (info [here](https://docs.docker.com/engine/install/)).
 
