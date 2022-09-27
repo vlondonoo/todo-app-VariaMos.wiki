@@ -49,17 +49,17 @@ Follow the next steps to create the triggers and connect them with the related g
 2. Select your project and click Open.
 3. Click on the top option _CREATE TRIGGER_.
 4. Enter the following trigger settings:
- * Name: Enter a name for your trigger.
- * Description (optional): Enter a description for your trigger.
- * Region: Select the [region](https://cloud.google.com/build/docs/locations) for your trigger.
- * Event: Select the repository event to invoke your trigger option _Push to a branch_
- * Source: Select _CONNECT NEW REPOSITORY_ then select github as source and click on _continue_ button.
-   - Authenticate your github account
-   - Select one of the new repositories.
+  * Name: Enter a name for your trigger.
+  * Description (optional): Enter a description for your trigger.
+  * Region: Select the [region](https://cloud.google.com/build/docs/locations) for your trigger.
+  * Event: Select the repository event to invoke your trigger option _Push to a branch_
+  * Source: Select _CONNECT NEW REPOSITORY_ then select github as source and click on _continue_ button.
+    - Authenticate your github account
+    - Select one of the new repositories.
 ![authenticateGithub](https://user-images.githubusercontent.com/31322102/192653511-c8f750c9-5416-4d44-b9de-d960d329d7da.gif)
    
   - Branch or Tag: Specify a regular expression with the branch or tag value to match. for this case will be the main branch, the regular expression for this is `^main$`.
- * Configuration: Select the build config file located in your remote repository or create an inline build config file to use for your build. In this case we are going to configure the _cloudbuild.json_ file, it location it will be on the repository
+  * Configuration: Select the build config file located in your remote repository or create an inline build config file to use for your build. In this case we are going to configure the _cloudbuild.json_ file, it location it will be on the repository
 
 5. Click on the _CREATE_ blue button located at the botton to create the trigger.
 
