@@ -22,6 +22,7 @@ In order to derivate this TO-Do project with variaMos tool and FragOp framework,
 
 1.  **[Requirements](https://github.com/vlondonoo/todo-app-VariaMos/wiki/Requirements)**
 2.  **[To‐do project set‐up](https://github.com/vlondonoo/todo-app-VariaMos/wiki/To%E2%80%90do-project-set%E2%80%90up)**
-3.  **[Derive a to‐do application](https://github.com/vlondonoo/todo-app-VariaMos/wiki/Derive-a-to%E2%80%90do-application)**
-4.  **[Deploy a to‐do application](https://github.com/vlondonoo/todo-app-VariaMos/wiki/Deploy-a-to%E2%80%90do-application)**
-5.  **[Run the derived project](https://github.com/vlondonoo/todo-app-VariaMos/wiki/Run-the-derived-project)**
+2.  **[Setting up cloud elements](https://github.com/vlondonoo/todo-app-VariaMos/wiki/Setting-up-cloud-elements)**
+4.  **[Derive a to‐do application](https://github.com/vlondonoo/todo-app-VariaMos/wiki/Derive-a-to%E2%80%90do-application)**
+5.  **[Deploy a to‐do application](https://github.com/vlondonoo/todo-app-VariaMos/wiki/Deploy-a-to%E2%80%90do-application)**
+6.  **[Run the derived project](https://github.com/vlondonoo/todo-app-VariaMos/wiki/Run-the-derived-project)**
