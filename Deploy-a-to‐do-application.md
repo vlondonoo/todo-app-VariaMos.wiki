@@ -23,14 +23,22 @@ In this section, we will learn how to deploy a specific derivated to-do applicat
 <br />
 
   ![image](https://user-images.githubusercontent.com/31322102/192784122-b7136669-9312-42df-8419-c4e37b5f5249.png)
+<br />
+
   As you can see in the image above  it was just updated a minute ago an all the code its there.
 
 2. Check the build Go to your google cloud account and check the build [here](https://console.cloud.google.com/cloud-build/builds)
+   <br />
+
    ![image](https://user-images.githubusercontent.com/31322102/192784756-bb417823-7d07-4db7-8e8f-914e2713fd01.png)
    <br />
 
   Click on the build number to get more detail about the process.
+   <br />
+
   ![image](https://user-images.githubusercontent.com/31322102/192785118-4dfd9e52-8c71-4ce9-a060-777fef7e918e.png)
+  <br />
+
 
 
 3. Review the google cloud run to see the state of the deployed app [here](https://console.cloud.google.com/run), the click on the service updated to know more details.
