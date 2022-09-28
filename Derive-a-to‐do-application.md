@@ -1,12 +1,5 @@
 In this section, we will learn how to derive a specific to-do application, by using the to-do project and how to deploy it to google cloud automatically.
 
-# Add personal access token to the configuration
-1. Go to VariaMos _config_ menu option.
-2. Look for the _Custom Config_ textarea, and add the token generated in the _[setting up cloud elements](https://github.com/vlondonoo/todo-app-VariaMos/wiki/Setting-up-cloud-elements)_ section.
-
-![image](https://user-images.githubusercontent.com/31322102/192685116-96025fb2-bcb6-4e97-9336-fa2fa4b4a76c.png)
-
-
 The next items are available in the _derivation_ menu, some of them will allow us to derive specific spl applications (products). We will explain the use of these elements in this section.
 
 ![image](https://user-images.githubusercontent.com/31322102/192677291-bc8eff0b-7788-465f-a749-575c66d13978.png)
