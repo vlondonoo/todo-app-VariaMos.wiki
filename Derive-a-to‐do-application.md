@@ -28,6 +28,8 @@ In this new approach with this example we have two interconected applications(Fr
 3. Select the _Execute Derivation_ option.
 4. Confirm the execution by clicking on the _Confirm_ button.
 
+![executederivation](https://user-images.githubusercontent.com/31322102/192685652-861fa405-d1b2-4b10-8252-099797c8f147.gif)
+
 # Clean derivation
 1. Go to the _ComponentModel_ tab.
 2. Go to _Derivation_ grey menu.
