@@ -9,7 +9,8 @@ The next items are available in the _derivation_ menu, some of them will allow u
 2. Select _Projects_ menu option.
 3. Select the _to-do_ project.
 4. Go to the _FeatureModel_ section.
-5. Select or unselect the features that are needed for the new product, there are some components that are mandatory because represent the base for the products which are BasicStruture and To-do. In this example, we will select all the features without including the OrderByTitle feature, which means, we will derive a to-do application that includes everything, but none the OrderByTitle functionality (which allows to order the tasks by title).
+5. Select or unselect the features that are needed for the new product, there are some components that are mandatory because represent the base for the products which are BasicStruture and To-do. In this example, we will select all the features without including the **Images feature**, which means, we will derive a to-do application that includes everything, but none the Images functionality (which allows to upload images related to the tasks).
+In this new approach with this example we have two interconected applications(Frontend and Backend), so when we select the features we should be aware to select the feaures in both sides of the aplications.
 6. Click the _save all models_ button (the first one in the buttons area) to save the selected features.
 
 ![save-model](https://user-images.githubusercontent.com/31322102/128612233-d57b43b2-e98d-4420-863e-11b300b35efe.gif)
