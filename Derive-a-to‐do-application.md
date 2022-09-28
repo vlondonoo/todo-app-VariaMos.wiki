@@ -35,10 +35,15 @@ In this new approach with this example we have two interconected applications(Fr
 2. Go to _Derivation_ grey menu.
 3. Select the _Customize Derivation_ option.
 5. Select _next_ button.
-6. Customize the constants file, depending on the local MySQL credentials. Here you should place an user and password of your mysql database, which will be required to run the derived application. This is explained in the this page.
-7. Confirm the action
+6. Customize the constants file from the _Frontend_ app, depending on the BACKEND_URL, in this case we are going to use the public url created from the service google cloud run.
+7. Select _Start/Next_ button.
+8. Customize the cloudbuild file for the _Frontend_ app. In this case is important to customize the project-name from google cloud created on the [Setting up cloud elements](https://github.com/vlondonoo/todo-app-VariaMos/wiki/Setting-up-cloud-elements), also create an image-name then change the service name for the one that you create en your google cloud run service from the **frontend** app. the rest of the information will be the same as its shown in the next image and the steps are the build, run and the deploy to google cloud.
+![image](https://user-images.githubusercontent.com/31322102/192775337-1573163b-5f76-478f-b762-db8129bed1f1.png)
+9. Select _Start/Next_ button.
+10. Customize the cloudbuild file for the _Backend_ app. In this case is important to customize the project-name from google cloud created on the [Setting up cloud elements](https://github.com/vlondonoo/todo-app-VariaMos/wiki/Setting-up-cloud-elements), also create an image-name then change the service name for the one that you create en your google cloud run service from the **backend** app. the rest of the information will be the same as its shown in the image above and the steps are the build, run and the deploy to google cloud.
+11. Select _Start/Next_ button to save the changes.
 
-![custom](https://user-images.githubusercontent.com/31322102/126466543-1d7cd8a8-1aab-4f61-a3d9-1e1745fbb383.gif)
+![customize](https://user-images.githubusercontent.com/31322102/192777624-23ce6226-5166-4708-ba5e-ff9b0f6a9cc2.gif)
 
 # Clean derivation
 1. Go to the _ComponentModel_ tab.
@@ -48,16 +53,3 @@ In this new approach with this example we have two interconected applications(Fr
 5. Confirm the action.
 
 ![cleanComents](https://user-images.githubusercontent.com/31322102/192768110-34434bfb-f60e-4fa0-a094-2f23ecb48684.gif)
-
-
-# Obtain the derived product
-This item is going to download the executed product to work on.
-
-1. Go to the _ComponentModel_ tab.
-2. Go to _Derivation_ grey menu.
-3. Select the _Obtain Product (.zip)_ option.
-4. Confirm the action.
-
-Here you will get the derived application code. This is an assembled code which includes the functionalities related with the selected features for this specific product.
-
-![image](https://user-images.githubusercontent.com/31322102/124483426-f109ed00-dd6f-11eb-9298-96ff97787e7c.png)
