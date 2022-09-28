@@ -1,5 +1,31 @@
 In this section, we will learn how to deploy a specific derivated to-do application, by using the to-do project with variaMos and FragOP, GitHub, and Google cloud platform([GCP](https://cloud.google.com)).
 
+# Add personal access token to the configuration
+1. Go to VariaMos _config_ menu option.
+2. Look for the _Custom Config_ textarea, and add the token generated in the _[setting up cloud elements](https://github.com/vlondonoo/todo-app-VariaMos/wiki/Setting-up-cloud-elements)_ section.
+
+![image](https://user-images.githubusercontent.com/31322102/192685116-96025fb2-bcb6-4e97-9336-fa2fa4b4a76c.png)
+
+# Deploy applications
+
+1. Go to the _DeploymenttModel_ tab.
+2. Go to _Derivation_ grey menu.
+3. Select the _Upload Apps to Github_ option.
+4. Select the application to deploy.
+5. Enter you github username and repoisory that you created for the app selected (all of this created on the [_Setting up cloud elements_](https://github.com/vlondonoo/todo-app-VariaMos/wiki/Derive-a-to%E2%80%90do-application) section).
+4. Confirm the execution by clicking on the _Confirm_ button.
+
+
+
+
+
+
+
+
+
+
+
+
 For this thwy will be needed some extra configurations and set up
 
  ## 1.  **Create two new GitHub repositories**
