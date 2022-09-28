@@ -34,7 +34,7 @@ In this new approach with this example we have two interconected applications(Fr
 1. Go to the _ComponentModel_ tab.
 2. Go to _Derivation_ grey menu.
 3. Select the _Clean comments_ option.
-4. In the empty field, you should write the name of a file that is needed be cleaned (to delete some comments that VariaMos and FragOP include in the product derivation process). In this case, you should type _package.json_ because this type of file doesn't allow comments. And if you keep those comments, the application won't execute and run.
+4. In the empty field, you should write the name of a file that is needed be cleaned (to delete some comments that VariaMos and FragOP include in the product derivation process). In this case, you should type one by one each of the files _Backend/package.json_, also _Backend/cloudbuild.json_ and _Frontend/cloudbuild.json_ because this type of file doesn't allow comments. And if you keep those comments, the application won't execute and run.
 5. Confirm the action.
 
 ![product2](https://user-images.githubusercontent.com/31322102/124483053-8a84cf00-dd6f-11eb-8ed4-5cf40832e48d.gif)
