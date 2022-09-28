@@ -18,18 +18,24 @@ In this section, we will learn how to deploy a specific derivated to-do applicat
 ![deploy](https://user-images.githubusercontent.com/31322102/192781911-60d1d830-64a1-4da4-82c5-c46ef574316c.gif)
 
 # Review Deployment
-1. Go to your github repository and review if your code it is already updated to the main branch
-![image](https://user-images.githubusercontent.com/31322102/192784122-b7136669-9312-42df-8419-c4e37b5f5249.png)
-As you can see in the image above  it was just updated a minute ago an all the code its there.
+
+1. Go to your github repository and review if your code it is already updated to the main branch.
+<br />
+
+  ![image](https://user-images.githubusercontent.com/31322102/192784122-b7136669-9312-42df-8419-c4e37b5f5249.png)
+  As you can see in the image above  it was just updated a minute ago an all the code its there.
 
 2. Check the build Go to your google cloud account and check the build [here](https://console.cloud.google.com/cloud-build/builds)
-![image](https://user-images.githubusercontent.com/31322102/192784756-bb417823-7d07-4db7-8e8f-914e2713fd01.png)
+   ![image](https://user-images.githubusercontent.com/31322102/192784756-bb417823-7d07-4db7-8e8f-914e2713fd01.png)
+   <br />
 
-Click on the build number to get more detail about the process
-![image](https://user-images.githubusercontent.com/31322102/192785118-4dfd9e52-8c71-4ce9-a060-777fef7e918e.png)
+  Click on the build number to get more detail about the process.
+  ![image](https://user-images.githubusercontent.com/31322102/192785118-4dfd9e52-8c71-4ce9-a060-777fef7e918e.png)
 
 
 3. Review the google cloud run to see the state of the deployed app [here](https://console.cloud.google.com/run), the click on the service updated to know more details.
-![image](https://user-images.githubusercontent.com/31322102/192785719-8f56de09-8eba-49f0-8752-430fd9bb4594.png)
+<br />
+
+  ![image](https://user-images.githubusercontent.com/31322102/192785719-8f56de09-8eba-49f0-8752-430fd9bb4594.png)
 
 
