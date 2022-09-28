@@ -61,8 +61,7 @@ Follow the next steps to create the triggers and connect them with the related g
 ![authenticateGithub](https://user-images.githubusercontent.com/31322102/192653511-c8f750c9-5416-4d44-b9de-d960d329d7da.gif)
    
   - Branch or Tag: Specify a regular expression with the branch or tag value to match. for this case will be the main branch, the regular expression for this is `^main$`.
-  * Configuration: Select the build config file located in your remote repository or create an inline build config file to use for your build. In this case we are going to configure the _cloudbuild.json_ file, it location it will be on the repository
-
+  * Configuration: Select the build config file located in your remote repository or create an inline build config file to use for your build. In this case we are going to configure the _cloudbuild.json_ file; a build config file defines the fields that are needed for Cloud Build to perform your tasks. more info [here](https://cloud.google.com/build/docs/configuring-builds/create-basic-configuration)
 5. Click on the _CREATE_ blue button located at the botton to create the trigger.
 
 As a resume the next gif show the resume of the configuration
