@@ -2,7 +2,7 @@ In this section, we will learn how to derive a specific to-do application, by us
 
 The next items are available in the _derivation_ menu, some of them will allow us to derive specific spl applications (products). We will explain the use of these elements in this section.
 
-![image](https://user-images.githubusercontent.com/31322102/126471635-5f0e58d8-989e-46e5-b32f-d5532a351abb.png)
+![image](https://user-images.githubusercontent.com/31322102/192677291-bc8eff0b-7788-465f-a749-575c66d13978.png)
 
 # Product configuration
 1. Open the VariaMos application over the browser.
