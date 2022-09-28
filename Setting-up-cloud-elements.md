@@ -67,6 +67,6 @@ Follow the next steps to create the triggers and connect them with the related g
 As a resume the next gif show the resume of the configuration
 ![trigger-config](https://user-images.githubusercontent.com/31322102/192655173-0e20cdd6-1165-48ac-a1af-e9766343cfac.gif)
 
-For mor info about the triggers and other possible configurations review the google cloud documentation [here](https://cloud.google.com/build/docs/automating-builds/create-manage-triggers#console)
+For more info about the triggers and other possible configurations review the google cloud documentation [here](https://cloud.google.com/build/docs/automating-builds/create-manage-triggers#console)
 
 
