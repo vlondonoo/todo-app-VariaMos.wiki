@@ -2,8 +2,9 @@ This page allows us to interact with the generated application and use all the f
 
 1. Sign in in your google cloud account.
 1. Go to Cloud run in google cloud console [here](https://console.cloud.google.com/run).
-1. Select the Frontend Service created to get the public url. if it is the first time check the port exposed you can changed it editting the service (for the frontend service should be 4200 and for the bakend service shoud be 3001)
+1. Select the Frontend Service created to get the public url. if it is the first time check the port exposed you can changed it editting the service (for the frontend service should be 80 and for the bakend service shoud be 3001).
 
+![port-service](https://user-images.githubusercontent.com/31322102/193284839-07c04017-e6c9-4eb4-b4e1-e1f2cf011f1d.gif)
 
 
 1. Interact with the derivated product.
