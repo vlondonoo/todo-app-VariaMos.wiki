@@ -18,9 +18,12 @@ The project has two different pages.
 
 Allows to create, delete redo and update the tasks.
 
-![image](https://user-images.githubusercontent.com/31322102/123581382-69d1dd80-d7a1-11eb-8466-bcb07efd8e6a.png)
+![image](https://user-images.githubusercontent.com/31322102/193268735-30693146-3a0d-46bf-a597-c41a38cd4dbb.png)
 
-There is the option to orderBythitle which is the ![image](https://user-images.githubusercontent.com/31322102/123581452-94239b00-d7a1-11eb-832a-fb3051ecbab2.png) button.
+There is the button option to orderBythitle
+
+![image](https://user-images.githubusercontent.com/31322102/193269121-5b75d5be-c0b8-4e3c-b2c6-31ff4fb3a5f5.png)
+
 
 Also, there is the option to upload the images and show them.
 
