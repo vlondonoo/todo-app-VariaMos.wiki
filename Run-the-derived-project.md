@@ -7,7 +7,7 @@ This page allows us to interact with the generated application and use all the f
 ![port-service](https://user-images.githubusercontent.com/31322102/193284839-07c04017-e6c9-4eb4-b4e1-e1f2cf011f1d.gif)
 
 
-1. Interact with the derivated product.
+4. Interact with the derivated product.
 
 
 ![cloud-run](https://user-images.githubusercontent.com/31322102/193179725-04c107c8-cbed-4473-8d32-23f582b6a5af.gif)
